@@ -3,7 +3,7 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import path
 
-from posts.views import homepage, post, about, search, postlist, allposts
+from posts.views import homepage, post, about, search, postlist, allposts, tag_list
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -13,6 +13,8 @@ urlpatterns = [
     path('search/', search, name = 'search'),
     path('postlist/<slug>/', postlist, name = 'postlist'), 
     path('posts/', allposts, name = 'allposts'),
+    path('tags/', tag_list, name='tag_list'),
+
     
 ]
 
